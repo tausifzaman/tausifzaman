@@ -39,7 +39,7 @@ I am Tausif Zaman, a cybersecurity expert based in Bangladesh. With extensive ex
 <br/>
 <hr/>
 
-<h2 align="center">⚡ Stats ⚡</h2>
+<h2 align="center"> Stats </h2>
 <br>
 <div align=center>
   <img width=390 src="https://github-readme-stats-salesp07.vercel.app/api?username=tausifzaman&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
