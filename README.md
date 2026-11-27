@@ -54,7 +54,7 @@ I am Tausif Zaman, a cybersecurity expert based in Bangladesh. With extensive ex
 <br/>
 
 <div align="center">
-  <a href="https://tausifzaman.online/donate.html" target="_blank">
+  <a href="https://tausifzaman.online/support" target="_blank">
     <img
       src="https://raw.githubusercontent.com/tausifzaman/PassGenerator/main/donation.gif"
       width="300"
