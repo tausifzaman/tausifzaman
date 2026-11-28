@@ -43,12 +43,12 @@ I am Tausif Zaman, a cybersecurity expert based in Bangladesh. With extensive ex
 <br>
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tausifzaman&theme=github_dark" width="100%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tausifzaman&theme=github_dark" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tausifzaman&theme=github_dark" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tausifzaman&show_icons=true&hide_border=true&hide_rank=true&include_all_commits=true&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&custom_title=Security%20%26%20Dev%20Metrics" width="58%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tausifzaman&layout=pie&hide_border=true&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9" width="39%" />
+</br>
+  <img src="https://streak-stats.demolab.com?user=tausifzaman&theme=dark&hide_border=true&background=0D1117&ring=00FF88&fire=00E5FF&currStreakLabel=00FF88" height="170" />
 </p>
-
-
-<br/><br/>
+<br/>
 
 <hr/>
 
@@ -56,11 +56,6 @@ I am Tausif Zaman, a cybersecurity expert based in Bangladesh. With extensive ex
 
 <div align="center">
   <a href="https://tausifzaman.online/support" target="_blank">
-    <img
-      src="https://raw.githubusercontent.com/tausifzaman/PassGenerator/main/donation.gif"
-      width="300"
-      alt="Buy Me a Coffee by Crypto">
+    <img src="https://raw.githubusercontent.com/tausifzaman/tausifzaman/main/donation.gif" width="300" alt="Buy Me a Coffee by Crypto" />
   </a>
 </div>
-
-<br/>
